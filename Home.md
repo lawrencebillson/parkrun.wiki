@@ -1,7 +1,11 @@
 # Welcome to the parkrunPortable wiki!
 ![Logo - featuring a cute sleepy looking koala](https://raw.githubusercontent.com/lawrencebillson/parkrun/master/www/parkrunlogo.jpg)
 ## What is it?
-This project uses OpenWRT on a small wireless router to process parkrun results.   My wife hated not being able to do parkrun results from her iPad at the cafe and bugged me into doing something. This is pretty much the minimum viable product. 
+This project uses OpenWRT on a small wireless router (Kingston MLWG2) to process parkrun results.   My wife hated not being able to do parkrun results from her iPad at the cafe and bugged me into doing something. This is pretty much the minimum viable product. 
+
+## What does the MLWG2 look like?
+Here's a photo from Kingston:
+![Kingston MLWG2](http://media.kingston.com/images/products/MLWG2_64GB_lr.jpg)
 
 ## What hardware does it support?
 Standard parkrun issue Opticon barcode scanner, standard parkrun issue Junsd stopwatch. 
@@ -19,6 +23,9 @@ If you want to have a go and you've got the appropriate skills, take a crack wit
 
 ## Can you sell me one?
 Maybe, but I'm worried about warranty implications of doing this. There are half a dozen of these things being used every week in Australia. They work. I'm just worried that I won't be able to provide the level of support that would go along with a more traditional 'goods in exchange for cash' transaction. 
+
+## Can I use the MLWG2 for all of those great features I see on the Kingston website?
+Not really. It's pretty much a parkrunPortable appliance when the installer has finished with it.
 
 ## Can I use a Kingston MLWG3? Some other device?
 Maybe, but it's not something I'm going to help with yet. When the MLWG2 goes end-of life, I'll update the software to run on some other device. 
