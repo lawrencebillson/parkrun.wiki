@@ -4,13 +4,16 @@ This project uses OpenWRT on a small wireless router (Kingston MLWG2) to process
 
 ## What does the MLWG2 look like?
 Here's a photo from Kingston:
+
 ![Kingston MLWG2](http://media.kingston.com/images/products/MLWG2_64GB_lr.jpg)
 
 ## What hardware does it support?
-Standard parkrun issue Opticon barcode scanner, standard parkrun issue Junsd stopwatch. 
+parkrunPortable has been tested with:
+* Opticon OPN-3002 barcode scanner
+* Junsd model JS-9006P stopwatch
 
 ## Can I do parkrun results on my iPad, iPhone, Android, Mac, Windows 10 PC?
-Yes, as long as it's got wifi and a web browser, it should work. Apple iPhones and iPads will need a better browser than Safari, but that's all pretty easy. 
+Yes, as long as it's got wifi and a web browser. Apple iPhones and iPads will need a better browser than Safari, but that's all pretty easy. 
 
 ## How do I use it?
 Bronwyn Bell has written some great run director instructions here: [User Instructions](https://github.com/lawrencebillson/parkrun/raw/master/OperatingInstructions-parkrunPortable%20v1-3.pdf)
