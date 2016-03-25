@@ -1,5 +1,3 @@
-# The Wall of Shame
-
 parkrunPortable is being used at the following events:
 
 ### Australia
