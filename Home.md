@@ -17,8 +17,8 @@ Yes, as long as it's got wifi and a web browser. Apple iPhones and iPads will ne
 ## How do I use it?
 Bronwyn Bell has written some great run director instructions here: [User Instructions](https://github.com/lawrencebillson/parkrun/raw/master/OperatingInstructions-parkrunPortable%20v1-3.pdf)
 
-## Who is using these?
-There are at least 5 'in the wild' that I know about. There's a list 
+## Who uses these?
+There are at least 5 'in the wild' that I know about. There's a list [here.](https://github.com/lawrencebillson/parkrun/wiki/The-Wall-of-Shame)
 
 ## How do I get one?
 You've got two options - you can mail me a Kingston [MLWG2](http://support.kingston.com/en/support/technical/products?&model=mlwg2) (or put my address down when you order one) plus the postage to your place from Perth, Western Australia. As long as you've transferred me enough for the postage you should get it within a week or two of the MLWG2 getting to me. 
