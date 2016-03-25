@@ -1,7 +1,10 @@
 parkrunPortable is being used at the following events:
 
 ### Australia
+* Bibra Lake
+* Geographe
 * Maylands Peninsula
+* Pioneer
 
 
 
