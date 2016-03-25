@@ -15,7 +15,7 @@ Bronwyn Bell has written some great run director instructions here: [User Instru
 ## How do I get one?
 You've got two options - you can mail me a Kingston MLWG2 (or put my address down when you order one) plus the postage to your place from Perth, Western Australia. As long as you've transferred me enough for the postage you should get it within a week or two of the MLWG2 getting to me in Perth. 
 
-If you want to have a go and you've got the appropriate skills, take a crack with what's in the repo. I can't really offer remote support. 
+If you want to have a go and you've got the appropriate skills, take a crack with what's in the repo. I can't really offer remote support. Instructions are [here.](https://github.com/lawrencebillson/parkrun/raw/master/parkrunPortableInstallationInstructions.pdf)
 
 ## Can you sell me one?
 Maybe, but I'm worried about warranty implications of doing this. There are half a dozen of these things being used every week in Australia. They work. I'm just worried that I won't be able to provide the level of support that would go along with a more traditional 'goods in exchange for cash' transaction. 
