@@ -1,5 +1,5 @@
 # Welcome to the parkrunPortable wiki!
-
+![Logo - featuring a cute sleepy looking koala](https://raw.githubusercontent.com/lawrencebillson/parkrun/master/www/parkrunlogo.jpg)
 ## What is it?
 This project uses OpenWRT on a small wireless router to process parkrun results.   My wife hated not being able to do parkrun results from her iPad at the cafe and bugged me into doing something. This is pretty much the minimum viable product. 
 
