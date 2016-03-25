@@ -33,5 +33,8 @@ Also, it's kind of tricky. There are some notes in the /tmp of the repo that rem
 ## Can I just run it on my Linux computer
 Sure. The kernel modules you'll need are pl2303 and opticon. Most Linux distributions have those modules available. If you plug the barcode scanner and it shows up in 'dmesg', you're most of the way there. 
 
+## Why is the code written in Bourne, Perl & Python?
+It's a minimum viable product. I've been very lazy with my coding - note the lack of error handling, logging, exceptions, etc. 
+
 ## Can I help?
-If you're interested in taking over support let me know. I'm happy to do little bits and pieces on it, but I'm a really bad web developer.
+If you're interested in taking over support let me know. I'm happy to do little bits and pieces on it, but as you can probably tell, I'm not really a programmer. 
