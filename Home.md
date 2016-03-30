@@ -49,3 +49,10 @@ It's a minimum viable product. I've been very lazy with my coding - note the lac
 
 ## Can I help?
 If you're interested in taking over support let me know. I'm happy to do little bits and pieces on it, but as you can probably tell, I'm not really a programmer. 
+
+## License and credits
+parkrunPortable is free software - go nuts. It's based on some excellent work by:
+* The OpenWRT crew - great work! License details here: [OpenWRT License Page](https://wiki.openwrt.org/about/license)
+* Fazal Majid for his cs1504 script - this is used to download the barcodes
+* The parkrun crew for the logo that I hastily remixed for local conditions (added a koala)
+ 
