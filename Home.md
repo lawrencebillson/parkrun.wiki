@@ -21,8 +21,6 @@ Bronwyn Bell has written some great run director instructions here: [User Instru
 There are at least 5 'in the wild' that I know about. There's a list [here.](https://github.com/lawrencebillson/parkrun/wiki/The-Wall-of-Shame)
 
 ## How do I get one?
-You've got two options - you can mail me a Kingston [MLWG2](http://support.kingston.com/en/support/technical/products?&model=mlwg2) (or put my address down when you order one) plus the postage to your place from Perth, Western Australia. As long as you've transferred me enough for the postage you should get it within a week or two of the MLWG2 getting to me. 
-
 If you want to have a go and you've got the appropriate skills, take a crack with what's in the repo. I can't really offer remote support. Instructions are [here.](https://github.com/lawrencebillson/parkrun/raw/master/parkrunPortableInstallationInstructions.pdf)
 
 ## Can you sell me one?
@@ -39,7 +37,7 @@ The Opticon barcode scanner's kernel module was removed from OpenWRT for some un
 ## I hack Linux Kernels all day - What could go wrong?
 The MLWG2 was chosen, in part, because it has enough flash space. Many OpenWRT compatible devices won't have enough flash. 
 
-Also, it's kind of tricky. There are some notes in the /tmp of the repo that remind me how to do it. 
+Also, it's kind of tricky. There are some notes in the /tmp of the repo that remind me how to do it. There are some manual install instructions if you want to start getting creative as well. 
 
 ## Can I just run it on my Linux computer?
 Sure; this was originally developed on a BeagleBone.  You'll either need to use it from the command line, or figure out a way of getting the CGIs to run. The kernel modules you'll need are pl2303 and opticon. Most Linux distributions have those installed. If you plug the barcode scanner and it shows up in 'dmesg', you're most of the way there. 
@@ -55,4 +53,4 @@ parkrunPortable is free software - go nuts. It's based on some excellent work by
 * The OpenWRT crew - great work! License details here: [OpenWRT License Page](https://wiki.openwrt.org/about/license)
 * Fazal Majid for his cs1504 script - this is used to download the barcodes
 * The parkrun crew for the logo that I hastily remixed for local conditions (added a koala)
- 
+* Dominic Watkins - for testing and updating instructions
