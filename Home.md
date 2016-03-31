@@ -23,11 +23,16 @@ There are at least 5 'in the wild' that I know about. There's a list [here.](htt
 ## How do I get one?
 If you want to have a go and you've got the appropriate skills, take a crack with what's in the repo. I can't really offer remote support. Instructions are [here.](https://github.com/lawrencebillson/parkrun/raw/master/parkrunPortableInstallationInstructions.pdf)
 
+You'll need a Kingston MLWG2 - these can be had from eBay for AU$65-75. Make sure it's an MLWG2! 
+
+## How do I know I'm getting the right Kingston thingie?
+Check that it matches the photo above. Check that it's listed as being an MLWG2. That's the badger!
+
 ## Can you sell me one?
-Maybe, but I'm worried about warranty implications of doing this. There are half a dozen of these things being used every week in Australia. They work. I'm just worried that I won't be able to provide the level of support that would go along with a more traditional 'goods in exchange for cash' transaction. 
+Maybe, but I'm worried about warranty implications of doing this. There are half a dozen of these things being used every week in Australia. They work. I'm just worried that I won't be able to provide the level of support that would go along with a more traditional 'goods in exchange for cash' transaction. I'm a little bit scared of the Australian Consumer Law!
 
 ## Can I use the MLWG2 for all of those great features I see on the Kingston website?
-Not really. It's pretty much a parkrunPortable appliance when the installer has finished with it.
+Nope.  It's a single-purpose parkrunPortable appliance when the installer has finished with it.
 
 ## Can I use a Kingston MLWG3? Some other device?
 When the MLWG2 goes end-of life, I'll update the software to run on some other device. Because it requires a custom kernel module, it's much easier if we all stick to similar hardware.
