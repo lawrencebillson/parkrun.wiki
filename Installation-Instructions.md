@@ -1,0 +1,49 @@
+# Installation Instructions
+By Lawrence Billson & Dominic Watkins
+
+## You will need:
+* A Kingston MLWG2 wireless router
+* A USB memory device
+* A computer with:
+     * WiFI 
+     * Terminal emulation software (e.g. PuTTY) or ‘terminal’ on Mac OSX
+
+## The process flow:
+* Prepare a USB flash drive with the parkrunPortable software
+* Install parkrunPortable on the MLWG2 from the USB flash drive
+* Testing
+
+## Prepare a USB flash drive with parkrunPortable software
+1. Format your USB memory to be FAT32
+2. Download the USB stick software from github [https://github.com/lawrencebillson/parkrun/raw/master/tmp/usbstick.zip](https://github.com/lawrencebillson/parkrun/raw/master/tmp/usbstick.zip)
+3. Unzip the files and copy them into the root folder of your USB stick - make sure they're not hidden in a folder, they absolutely must be in the root
+
+## Install OpenWRT on your MLWG2 
+1. Confirm that your MLWG2 is completely powered off (no LEDs lit) 
+2. Confirm that your MLWG2 is NOT connected to a wired network.
+3. Insert the USB memory into the MLWG2. 
+4. Hold down the power button on your MLWG2 for at least 10 seconds until the blue lights come on
+5. After waiting for the MLWG2 to boot (the blue light stops flashing), connect to the MLWG2-??? from your WiFi computer
+6. Telnet to 192.168.201.254 - 
+     * On a Windows PC, run PuTTY, in the "Host Name (or IP address)" box, enter 192.168.201.254, select "Telnet" as the connection type, then click "Open"
+     * On a Mac, open terminal and type in window: telnet 192.168.201.254 
+7. When prompted, use the following credentials: `Username: admin` `press return when prompted for password`(password is blank).  You will be greeted with a # prompt.
+8. To copy the OpenWRT software onto the MLWG2s flash memory copy and paste each of these commands one at a time. When the (e)/(w) at the end stops switching they are finished:
+
+`mtd_write write /media/USB1/openwrt-15.05.1-ramips-mt7620-mlwg2-squashfs-sysupgrade.bin KernelA`
+
+Then copy and paste:
+
+`mtd_write -r write /media/USB1/openwrt-15.05.1-ramips-mt7620-mlwg2-squashfs-sysupgrade.bin KernelB`
+
+Once finished you can close the terminal window. 
+
+##Testing
+1. Connect to the parkrunPortable wireless LAN, password: `bushypark`
+2. Copy this address into your web browser: `192.168.2.1`
+3. You should now see the controls for parkrunPortable in your browser window!
+4. Read [Bron's Instructions](https://github.com/lawrencebillson/parkrun/raw/master/OperatingInstructions-parkrunPortable%20v1-3.pdf)and process some results before using it on a live parkrun; most run directors should have access to the test system. 
+
+
+
+
