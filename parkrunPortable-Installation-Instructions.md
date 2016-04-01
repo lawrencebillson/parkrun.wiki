@@ -29,7 +29,7 @@ Terminal is already installed as part of Mac OSX. Press F4 and type `terminal` a
 5. After waiting for the MLWG2 to boot (the blue light stops flashing), connect to the MLWG2-??? from your WiFi computer
 6. Telnet to 192.168.201.254 - 
      * On a Windows PC, run PuTTY, in the "Host Name (or IP address)" box, enter 192.168.201.254, select "Telnet" as the connection type, then click "Open"
-     * On a Mac, open terminal and type in window: telnet 192.168.201.254 
+     * On a Mac, open terminal and type `telnet 192.168.201.254` then enter 
 7. Login with the username: `admin` press return when prompted for password (password is blank).  You will be greeted with a # prompt.
 8. To copy the OpenWRT software onto the MLWG2s flash memory copy and paste each of these commands one at a time. When the (e)/(w) at the end stops switching they are finished:
 
