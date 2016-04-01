@@ -39,7 +39,7 @@ Then copy and paste:
 
 `mtd_write -r write /media/USB1/openwrt-15.05.1-ramips-mt7620-mlwg2-squashfs-sysupgrade.bin KernelB`
 
-Once finished you can close the terminal window. 
+After the copy has finished, you'll see the blue light flash and go solid. Your MLWG2 is now a parkrunPortable.
 
 ##Testing
 1. Connect to the parkrunPortable wireless LAN, password: `bushypark`
