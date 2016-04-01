@@ -26,7 +26,7 @@ Terminal is already installed as part of Mac OSX. Press F4 and type `terminal` a
 2. Confirm that your MLWG2 is NOT connected to a wired network.
 3. Insert the USB memory into the MLWG2. 
 4. Hold down the power button on your MLWG2 for at least 10 seconds until the blue lights come on
-5. After waiting for the MLWG2 to boot (the blue light stops flashing), connect to the MLWG2-??? from your WiFi computer
+5. After waiting for the MLWG2 to boot (the blue light stops flashing), connect to the _MLWG2-???_ from your WiFi computer. The ??? is based on the MLWG2's serial number and will be different for each person.
 6. Telnet to 192.168.201.254 - 
      * On a Windows PC, run PuTTY, in the "Host Name (or IP address)" box, enter 192.168.201.254, select "Telnet" as the connection type, then click "Open"
      * On a Mac, open terminal and type `telnet 192.168.201.254` then enter 
@@ -42,7 +42,7 @@ Then copy and paste:
 After the copy has finished, you'll see the blue light flash and go solid. Your MLWG2 is now a parkrunPortable.
 
 ##Testing
-1. Connect to the `parkrunPortable` wireless LAN, password: `bushypark`
+1. Connect to the _parkrunPortable_ wireless LAN, password: `bushypark`
 2. Copy this address into your web browser: `192.168.2.1`
 3. You should now see the controls for parkrunPortable in your browser window!
 4. Read [Bron's Instructions](https://github.com/lawrencebillson/parkrun/raw/master/OperatingInstructions-parkrunPortable%20v1-3.pdf) and process some results before using it on a live parkrun; run directors should have access to the test system. 
