@@ -39,7 +39,7 @@ When the MLWG2 goes end-of life, I'll update the software to run on some other d
 
 The Opticon barcode scanner's kernel module was removed from OpenWRT for some unknown reason. It's relatively straight forward to cross-compile a Linux kernel and create a package for the driver. It's just not the sort of thing a muggle would consider doing. 
 
-I've started considering future platforms for running this for when the MLWG2 is (eventually) discontinued. Join the discussion here: [Link to issue ID 3](https://github.com/lawrencebillson/parkrun/issues/3)
+I've started considering future platforms for running this for when the MLWG2 is (eventually) discontinued. Join the discussion [here:](https://github.com/lawrencebillson/parkrun/issues/3)
 
 ## I hack Linux Kernels all day - What could go wrong?
 The MLWG2 was chosen, in part, because it has enough flash space. Many OpenWRT compatible devices won't have enough flash. 
