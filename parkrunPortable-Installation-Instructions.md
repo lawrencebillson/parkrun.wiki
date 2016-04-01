@@ -26,7 +26,7 @@ By Lawrence Billson & Dominic Watkins
 6. Telnet to 192.168.201.254 - 
      * On a Windows PC, run PuTTY, in the "Host Name (or IP address)" box, enter 192.168.201.254, select "Telnet" as the connection type, then click "Open"
      * On a Mac, open terminal and type in window: telnet 192.168.201.254 
-7. When prompted, use the following credentials: `Username: admin` `press return when prompted for password`(password is blank).  You will be greeted with a # prompt.
+7. Login with the username: `admin` press return when prompted for password (password is blank).  You will be greeted with a # prompt.
 8. To copy the OpenWRT software onto the MLWG2s flash memory copy and paste each of these commands one at a time. When the (e)/(w) at the end stops switching they are finished:
 
 `mtd_write write /media/USB1/openwrt-15.05.1-ramips-mt7620-mlwg2-squashfs-sysupgrade.bin KernelA`
@@ -41,7 +41,7 @@ Once finished you can close the terminal window.
 1. Connect to the parkrunPortable wireless LAN, password: `bushypark`
 2. Copy this address into your web browser: `192.168.2.1`
 3. You should now see the controls for parkrunPortable in your browser window!
-4. Read [Bron's Instructions](https://github.com/lawrencebillson/parkrun/raw/master/OperatingInstructions-parkrunPortable%20v1-3.pdf)and process some results before using it on a live parkrun; most run directors should have access to the test system. 
+4. Read [Bron's Instructions](https://github.com/lawrencebillson/parkrun/raw/master/OperatingInstructions-parkrunPortable%20v1-3.pdf) and process some results before using it on a live parkrun; most run directors should have access to the test system. 
 
 
 
