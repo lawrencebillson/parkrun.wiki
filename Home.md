@@ -21,9 +21,14 @@ Bronwyn Bell has written some great run director instructions here: [User Instru
 There are at least 5 'in the wild' that I know about. There's a list [here.](https://github.com/lawrencebillson/parkrun/wiki/The-Wall-of-Shame)
 
 ## How do I get one?
-If you want to have a go and you've got the appropriate skills, take a crack with what's in the repo. I can't really offer remote support. Instructions are [here.](https://github.com/lawrencebillson/parkrun/raw/master/parkrunPortableInstallationInstructions.pdf)
+If you want to have a go and you've got the appropriate skills, take a crack with what's in the repo. I can't really offer remote support. Instructions are [here.](https://github.com/lawrencebillson/parkrun/wiki/parkrunPortable-Installation-Instructions)
 
 You'll need a Kingston MLWG2 - these can be had from eBay for AU$65-75. Make sure it's an MLWG2! 
+
+## Help! I can't make it work!
+You can post an 'issue' in the [issues](https://github.com/lawrencebillson/parkrun/issues) section. Parkrun folk are friendly - we'll try and help. **Please**, include a good description of your problem and a cut/paste of any error messages. Screenshots can be helpful. 
+
+Another alternative is to find a nearby friend with UNIX command line skills. 
 
 ## How do I know I'm getting the right Kingston thingie?
 Check that it matches the photo above. Check that it's listed as being an MLWG2. That's the badger!
