@@ -7,6 +7,10 @@ By Lawrence Billson & Dominic Watkins
      * WiFI 
      * Terminal emulation software (e.g. PuTTY) or ‘terminal’ on Mac OSX
 
+PuTTY for Windows is free, awesome and can be downloaded from [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
+
+Terminal is already installed as part of Mac OSX. Press F4 and type `terminal` and it should show up.
+
 ## The process flow:
 * Prepare a USB flash drive with the parkrunPortable software
 * Install parkrunPortable on the MLWG2 from the USB flash drive
