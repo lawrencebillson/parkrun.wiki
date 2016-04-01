@@ -42,10 +42,10 @@ Then copy and paste:
 After the copy has finished, you'll see the blue light flash and go solid. Your MLWG2 is now a parkrunPortable.
 
 ##Testing
-1. Connect to the parkrunPortable wireless LAN, password: `bushypark`
+1. Connect to the `parkrunPortable` wireless LAN, password: `bushypark`
 2. Copy this address into your web browser: `192.168.2.1`
 3. You should now see the controls for parkrunPortable in your browser window!
-4. Read [Bron's Instructions](https://github.com/lawrencebillson/parkrun/raw/master/OperatingInstructions-parkrunPortable%20v1-3.pdf) and process some results before using it on a live parkrun; most run directors should have access to the test system. 
+4. Read [Bron's Instructions](https://github.com/lawrencebillson/parkrun/raw/master/OperatingInstructions-parkrunPortable%20v1-3.pdf) and process some results before using it on a live parkrun; run directors should have access to the test system. 
 
 
 
