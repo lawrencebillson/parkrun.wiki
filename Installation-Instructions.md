@@ -1,4 +1,3 @@
-# Installation Instructions
 By Lawrence Billson & Dominic Watkins
 
 ## You will need:
