@@ -7,7 +7,7 @@ By Lawrence Billson & Dominic Watkins
      * WiFI 
      * Terminal emulation software (e.g. PuTTY) or ‘terminal’ on Mac OSX
 
-PuTTY for Windows is free, awesome and can be downloaded from [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html). You don't need to install PuTTY - just download it from the above link and leave it running in the background. 
+> PuTTY for Windows is free, awesome and can be downloaded from [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html). You don't need to install PuTTY - just download it from the above link and leave it running in the background. 
 
 Terminal is already installed as part of Mac OSX. Press F4 and type `terminal` and it should show up.
 
