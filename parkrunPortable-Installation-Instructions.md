@@ -25,7 +25,7 @@ By Lawrence Billson & Dominic Watkins
 1. Confirm that your MLWG2 is completely powered off (no LEDs lit) 
 2. Confirm that your MLWG2 is NOT connected to a wired network.
 3. Insert the USB memory into the MLWG2. 
-4. Hold down the power button on your MLWG2 for at least 10 seconds until the blue lights come on
+4. Hold down the power button on your MLWG2  until the **blue** lights come on
 5. After waiting for the MLWG2 to boot (the blue light stops flashing), connect to the _MLWG2-???_ from your WiFi computer. The ??? is based on the MLWG2's serial number and will be different for each person.
 6. Telnet to 192.168.201.254 - 
      * On a Windows PC, run PuTTY, in the "Host Name (or IP address)" box, enter 192.168.201.254, select "Telnet" as the connection type, then click "Open"
