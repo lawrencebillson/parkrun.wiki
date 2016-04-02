@@ -31,15 +31,16 @@ By Lawrence Billson & Dominic Watkins
      * On a Windows PC, run PuTTY, in the "Host Name (or IP address)" box, enter 192.168.201.254, select "Telnet" as the connection type, then click "Open"
      * On a Mac, open terminal and type `telnet 192.168.201.254` then enter 
 7. Login with the username: `admin` and press return.  You will be greeted with a _#_ prompt.
-8. To copy the OpenWRT software onto the MLWG2s flash memory copy and paste each of these commands one at a time. When the (e)/(w) at the end stops switching they are finished:
+8. To copy the OpenWRT software onto the MLWG2s flash memory copy and paste each of these commands one at a time. When the 
+(e)/(w) at the end stops switching they are finished:
 
+> To paste text in PuTTY - Click inside the window to make it active, then click the right mouse button to paste
 `mtd_write write /media/USB1/openwrt-15.05.1-ramips-mt7620-mlwg2-squashfs-sysupgrade.bin KernelA`
 
 Then copy and paste:
 
 `mtd_write -r write /media/USB1/openwrt-15.05.1-ramips-mt7620-mlwg2-squashfs-sysupgrade.bin KernelB`
 
-> To paste in PuTTY - Click inside the window to make it active, then click the right mouse button to paste
 
 After the copy has finished, the MLWG2 will reboot and automatically install the software. This takes about 3-4 minutes. You'll see the blue light flash and go solid. Your MLWG2 is now a parkrunPortable.
 
