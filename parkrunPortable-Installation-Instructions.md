@@ -41,8 +41,11 @@ Then copy and paste:
 
 `mtd_write -r write /media/USB1/openwrt-15.05.1-ramips-mt7620-mlwg2-squashfs-sysupgrade.bin KernelB`
 
+> You may see PuTTY or your telnet session error with a 'connection aborted' message. This is because the MLWG2-??? network goes away when the MLWG2 reboots.
 
 After the copy has finished, the MLWG2 will reboot and automatically install the software. This takes about 3-4 minutes. You'll see the blue light flash and go solid. Your MLWG2 is now a parkrunPortable.
+
+
 
 ##Testing
 1. Connect to the _parkrunPortable_ wireless LAN, password: `bushypark`
