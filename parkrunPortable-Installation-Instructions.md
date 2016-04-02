@@ -39,7 +39,7 @@ Then copy and paste:
 
 `mtd_write -r write /media/USB1/openwrt-15.05.1-ramips-mt7620-mlwg2-squashfs-sysupgrade.bin KernelB`
 
-> To paste in PuTTY - just click the right mouse button
+> To paste in PuTTY - Click inside the window to make it active, then click the right mouse button to paste
 
 After the copy has finished, the MLWG2 will reboot and automatically install the software. This takes about 3-4 minutes. You'll see the blue light flash and go solid. Your MLWG2 is now a parkrunPortable.
 
