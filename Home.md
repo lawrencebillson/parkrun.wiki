@@ -15,7 +15,7 @@ parkrunPortable has been tested with:
 Yes, as long as it's got wifi and a web browser. Apple iPhones and iPads will need a better browser than Safari, but that's all pretty easy. 
 
 ## How do I use it?
-Bronwyn Bell has written some great run director instructions here: [User Instructions](https://github.com/lawrencebillson/parkrun/raw/master/OperatingInstructions-parkrunPortable%20v1-3.pdf)
+Bronwyn Bell has written some great run director instructions here: [User Instructions](https://github.com/lawrencebillson/parkrun/raw/master/tmp/OperatingInstructions-parkrunPortable%20v1-3.pdf)
 
 ## Who uses these?
 There are at least 5 'in the wild' that I know about. There's a list [here.](https://github.com/lawrencebillson/parkrun/wiki/The-Wall-of-Shame)
