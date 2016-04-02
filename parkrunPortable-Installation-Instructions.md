@@ -7,7 +7,7 @@ By Lawrence Billson & Dominic Watkins
      * WiFI 
      * Terminal emulation software (e.g. PuTTY) or ‘terminal’ on Mac OSX
 
-PuTTY for Windows is free, awesome and can be downloaded from [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
+PuTTY for Windows is free, awesome and can be downloaded from [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html). You don't need to install PuTTY - just download it from the above link and leave it running in the background. 
 
 Terminal is already installed as part of Mac OSX. Press F4 and type `terminal` and it should show up.
 
@@ -30,7 +30,7 @@ Terminal is already installed as part of Mac OSX. Press F4 and type `terminal` a
 6. Telnet to 192.168.201.254 - 
      * On a Windows PC, run PuTTY, in the "Host Name (or IP address)" box, enter 192.168.201.254, select "Telnet" as the connection type, then click "Open"
      * On a Mac, open terminal and type `telnet 192.168.201.254` then enter 
-7. Login with the username: `admin` press return when prompted for password (password is blank).  You will be greeted with a # prompt.
+7. Login with the username: `admin` and press return.  You will be greeted with a _#_ prompt.
 8. To copy the OpenWRT software onto the MLWG2s flash memory copy and paste each of these commands one at a time. When the (e)/(w) at the end stops switching they are finished:
 
 `mtd_write write /media/USB1/openwrt-15.05.1-ramips-mt7620-mlwg2-squashfs-sysupgrade.bin KernelA`
@@ -39,10 +39,13 @@ Then copy and paste:
 
 `mtd_write -r write /media/USB1/openwrt-15.05.1-ramips-mt7620-mlwg2-squashfs-sysupgrade.bin KernelB`
 
-After the copy has finished, you'll see the blue light flash and go solid. Your MLWG2 is now a parkrunPortable.
+> To paste in PuTTY - just click the right mouse button
+
+After the copy has finished, the MLWG2 will reboot and automatically install the software. This takes about 3-4 minutes. You'll see the blue light flash and go solid. Your MLWG2 is now a parkrunPortable.
 
 ##Testing
 1. Connect to the _parkrunPortable_ wireless LAN, password: `bushypark`
+2. You can remove the USB stick and close your terminal/PuTTY session
 2. Copy this address into your web browser: `192.168.2.1`
 3. You should now see the controls for parkrunPortable in your browser window!
 4. Read [Bron's Instructions](https://github.com/lawrencebillson/parkrun/raw/master/OperatingInstructions-parkrunPortable%20v1-3.pdf) and process some results before using it on a live parkrun; run directors should have access to the test system. 
