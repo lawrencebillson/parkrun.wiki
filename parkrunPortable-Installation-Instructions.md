@@ -7,7 +7,7 @@ By Lawrence Billson & Dominic Watkins
      * WiFI 
      * Terminal emulation software (e.g. PuTTY) or ‘terminal’ on Mac OSX
 
-> PuTTY for Windows is free, awesome and can be downloaded from [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html). You don't need to install PuTTY - just download it from the above link and leave it running in the background. 
+> PuTTY for Windows is free, awesome and can be downloaded from [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html). You don't need to install PuTTY - just download _putty.exe_ from the above link and leave it running in the background. 
 
 >Terminal is already installed as part of Mac OSX. Press F4 and type `terminal` and it should show up.
 
@@ -53,7 +53,15 @@ After the copy has finished, the MLWG2 will reboot and automatically install the
 2. Copy this address into your web browser: `192.168.2.1`
 3. You should now see the controls for parkrunPortable in your browser window!
 4. Read [Bron's Instructions](https://github.com/lawrencebillson/parkrun/raw/master/OperatingInstructions-parkrunPortable%20v1-3.pdf) and process some results before using it on a live parkrun; run directors should have access to the test system. 
+5. Optional but recommended - Telnet to 192.168.2.1 and run `passwd`. This will set the root password for the device (not the _bushypark_ wireless key).
 
 
+## Notes
+*The procedure for installing OpenWRT on the MLWG2 comes from here:
+https://drive.google.com/folderview?id=0B0CKglNyN0URflpRWFMyWUFQa1dsRUJldlpoZTAtNGlH
+STdJY041NGd2ZmRfSDRhNkNOSkU&usp=drive_web
+*If this goes wrong, sorry but we can’t offer phone support.
+*If you want to muck around with stuff like root passwords, etc, take a look in the /tmp folder in the
+repo; there’s heaps of UNIX goodness in there.
 
 
