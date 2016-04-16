@@ -1,5 +1,5 @@
-# 1.5 (Not yet released)
-* Barcode scanning with USB barcode scanners, currently in the final stages of testing
+# 1.5 
+* Barcode scanning with USB barcode scanners, tested with 1, 2, and three barcode scanners running simultaneously. 
 
 # 1.4
-* USB web based upgrade
+* USB web based upgrade from a usb stick
