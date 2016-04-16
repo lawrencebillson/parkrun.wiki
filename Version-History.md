@@ -1,4 +1,4 @@
-# 1.5 
+# 1.5 (current)
 * Barcode scanning with USB barcode scanners, tested with 1, 2, and three barcode scanners running simultaneously. 
 
 # 1.4
