@@ -63,8 +63,4 @@ After the copy has finished, the MLWG2 will reboot and automatically install the
 * The procedure for installing OpenWRT on the MLWG2 comes from here:
 https://drive.google.com/folderview?id=0B0CKglNyN0URflpRWFMyWUFQa1dsRUJldlpoZTAtNGlH
 STdJY041NGd2ZmRfSDRhNkNOSkU&usp=drive_web
-* If this goes wrong, sorry but we can’t offer phone support.
-* If you want to muck around with stuff like root passwords, etc, take a look in the /tmp folder in the
-repo; there’s heaps of UNIX goodness in there.
-
-
+* If this goes wrong, sorry but we can’t offer phone support. Post in the 'issues' section - parkrun folk are a friendly bunch, we'll get you through!
