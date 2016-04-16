@@ -35,6 +35,8 @@ By Lawrence Billson & Dominic Watkins
 (e)/(w) at the end stops switching they are finished:
 
 > To paste text in PuTTY - Click inside the window to make it active, then click the right mouse button to paste
+
+
 `mtd_write write /media/USB1/openwrt-15.05.1-ramips-mt7620-mlwg2-squashfs-sysupgrade.bin KernelA`
 
 Then copy and paste:
