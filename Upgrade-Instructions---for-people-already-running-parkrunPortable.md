@@ -1,5 +1,3 @@
-# How to upgrade your parkrunPortable 
-
 ### I'm currently running version 1.3 or earlier
 
 There is no web based upgrade for these devices. The rough process is to:
