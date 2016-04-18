@@ -10,7 +10,7 @@ Here's a photo of one from Kingston:
 parkrunPortable has been tested with:
 * Opticon OPN-3002 barcode scanner
 * Junsd model JS-9006P stopwatch
-* Generic USB HID barcode scanners - you can scan tokens straight into parkrunPortable without an Opticon scanner
+* Generic USB HID barcode scanners - you can scan tokens straight into parkrunPortable without an Opticon scanner. [Details here.](https://github.com/lawrencebillson/parkrun/wiki/USB-Barcode-Scanning)
 
 ## Can I do parkrun results on my iPad/iPhone/Android/Mac/Commodore 64/Windows 10 PC?
 Yes, as long as it's got wifi and a web browser. Apple iPhones and iPads will need a better browser than Safari, but that's all pretty easy. 
