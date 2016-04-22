@@ -10,5 +10,11 @@ IOS doesn't give a user access to files on the device. Your web browser will nee
 
 We've found that iCab is the best option for this. Details for setting it up are in the user instructions.
 
-## Android - 
-Please update this section if you've found a browser that works well!
+## Android
+Help us by contributing details about your particular platform here!
+### Samsung Galaxy Tab
+Help us by contributing details about your particular platform here!
+### Google Nexus
+Help us by contributing details about your particular platform here!
+### Lenovo Tablet
+Help us by contributing details about your particular platform here!
