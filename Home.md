@@ -18,6 +18,8 @@ Yes, as long as it's got wifi and a web browser. Apple iPhones and iPads will ne
 ## How do I use it?
 Bronwyn Bell has written some great run director instructions here: [User Instructions](https://github.com/lawrencebillson/parkrun/raw/master/tmp/OperatingInstructions-parkrunPortable%20v1-3.pdf)
 
+A list of recommended [web browsers is here.](https://github.com/lawrencebillson/parkrun/wiki/Working-Web-Browsers)
+
 ## Who uses these?
 There are at least 5 'in the wild' that I know about. There's a list [here.](https://github.com/lawrencebillson/parkrun/wiki/The-Wall-of-Shame)
 
