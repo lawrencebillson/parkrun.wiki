@@ -8,7 +8,7 @@ Plug a USB barcode scanner in. Scan finish and athlete tokens as you would, and 
 
 ### Can I have more than one barcode scanner going at a time?
 
-Yes. Using a USB hub, I've had as many as three barcode scanners in during my development. A separate barcode file is created for each scanner. 
+Yes. Using a USB hub, I've had as many as three barcode scanners in during my development. A separate barcode file is created for each scanner, just like when multiple Opticon scanners are used.
 
 ### Can I scan phone screens?
 
