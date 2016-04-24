@@ -4,7 +4,7 @@ Starting in version 1.5, parkrunPortable will detect if a USB barcode scanner is
 
 ### How do I make it work?
 
-Plug a USB barcode scanner in. Scan finish and athlete tokens as you would, and in the regular file download folder, you'll see a file for each barcode scanner detected.
+Plug a USB barcode scanner in. Scan finish and athlete tokens as you would with the Opticon, and in the regular file download folder, you'll see a file for each barcode scanner detected.
 
 ### Can I have more than one barcode scanner going at a time?
 
@@ -26,6 +26,6 @@ Any barcode scanner that presents itself as a USB keyboard should work.
 
 ### Bluetooth or wireless barcode scanners?
 
-Maybe. If you mail me one,  I'll give it a good old Aussie go. 
+Maybe. If you mail me one,  I'll give it a good old Aussie go. Open an [issue](https://github.com/lawrencebillson/parkrun/issues) and we can get started.
 
 
