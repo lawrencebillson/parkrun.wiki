@@ -1,4 +1,4 @@
-Instructions for processing your parkrun results with parkrunPortable are in Bron's [User Instruction](https://github.com/lawrencebillson/parkrun/raw/master/tmp/OperatingInstructions-parkrunPortable%20v1-3.pdf).
+Instructions for processing your parkrun results with parkrunPortable are in Bron's [User Instructions](https://github.com/lawrencebillson/parkrun/raw/master/tmp/OperatingInstructions-parkrunPortable%20v1-3.pdf).
 
 We're hoping to:
 * Rewrite them in a wiki format so they can be updated more easily
