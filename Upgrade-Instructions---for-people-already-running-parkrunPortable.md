@@ -1,8 +1,16 @@
 ### I'm currently running version 1.3 or earlier
 
-There is no web based upgrade for these devices. The rough process is to:
-* Copy the sysupgrade image (in the usbfiles.zip) via SCP onto the device
-* Execute `sysupgrade -n <filename>`
+There is no web based upgrade for these devices. To manually upgrade:
+* Download the current parkrunPortable system image from [https://github.com/lawrencebillson/parkrun/raw/master/tmp/usbstick.zip](https://github.com/lawrencebillson/parkrun/raw/master/tmp/usbstick.zip)
+* Unzip the file
+* Power on, and connect to the parkrunPortable wifi network
+* Using scp, copy the sysupgrade image into your parkrunPortable's /tmp directory
+`scp openwrt-15.05.1-ramips-mt7620-mlwg2-squashfs-sysupgrade.bin root@192.168.2.1:/tmp`
+* Login to your parkrunPortable with SSH
+`ssh root@192.168.2.1`
+* Execute sysupgrade
+`sysupgrade -n /tmp/openwrt-15.05.1-ramips-mt7620-mlwg2-squashfs-sysupgrade.bin`
+* The upgrade will take about 5 minutes - you'll see the blue light flash for a bit, and bob's your uncle!
 
 
 ### I'm currently running version 1.4 or later
