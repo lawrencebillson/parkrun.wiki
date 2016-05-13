@@ -13,12 +13,13 @@ There is no web based upgrade for these devices. To manually upgrade:
 * Execute sysupgrade
 
 `sysupgrade -n /tmp/openwrt-15.05.1-ramips-mt7620-mlwg2-squashfs-sysupgrade.bin`
-* The upgrade will take about 5 minutes - you'll see the blue light flash for a bit, and bob's your uncle!
+* The upgrade will take about 5 minutes - you'll see the blue light flash for a bit, and Bob's your uncle!
 
 
 ### I'm currently running version 1.4 or later
 
 There is a web based "upgrade from usb" option. This makes life fairly easy. 
 * Copy the sysupgrade image into the root folder of a FAT32 formatted USB stick in a file called parkrunupgrade.bin
+* Power on your parkrunPortable and insert your USB stick (in the parkrunPortable)
 * Click on the "upgrade from usb" option on the web interface
 * After about 3 minutes, your parkrunPortable should be running whatever firmware you put in the parkrunupgrade.bin file
