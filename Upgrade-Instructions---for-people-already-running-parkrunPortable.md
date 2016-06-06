@@ -1,7 +1,7 @@
 ### I'm currently running version 1.4 or later
 
-There is a web based "upgrade from usb" option. This makes life fairly easy. 
-* Copy the sysupgrade image into the root folder of a FAT32 formatted USB stick in a file called parkrunupgrade.bin
+There is a web based "upgrade from usb" option. To use it:
+* Download the [parkrunupgrade.bin](https://github.com/lawrencebillson/parkrun/raw/master/tmp/parkrunupgrade.bin) file into the root folder of a USB stick (**Must **be formatted FAT32, the file **must **be in the root folder and named parkrunupgrade.bin) 
 * Power on your parkrunPortable and insert your USB stick (in the parkrunPortable)
 * Click on the "upgrade from usb" option on the web interface
 * After about 3 minutes, your parkrunPortable should be running whatever firmware you put in the parkrunupgrade.bin file
