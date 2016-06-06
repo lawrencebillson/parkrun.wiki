@@ -1,3 +1,7 @@
+# 1.6
+* Further stopwatch reliability enhancements
+* Automatic stopwatch detection
+
 # 1.5a
 * Improved reliability with stopwatch downloads - if the stopwatch has more than one event, they are all downloaded in individual files.
 
