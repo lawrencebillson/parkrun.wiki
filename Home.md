@@ -29,15 +29,15 @@ If you want to have a go and you've got the appropriate skills, take a crack wit
 You'll need a Kingston MLWG2 - these can be had from eBay for AU$65-75. Make sure it's an MLWG2! 
 
 ## Help! I can't make it work!
-You can post an 'issue' in the [issues](https://github.com/lawrencebillson/parkrun/issues) section. Parkrun folk are friendly - we'll try and help. **Please**, include a good description of your problem and a cut/paste of any error messages. Screenshots can be helpful. 
+You can post an 'issue' in the [issues](https://github.com/lawrencebillson/parkrun/issues) section. parkrun folk are friendly - we'll try and help. **Please**, include a good description of your problem and a cut/paste of any error messages. Screenshots can be helpful. 
 
 Another alternative is to find a nearby friend with UNIX command line skills. 
 
 ## How do I know I'm getting the right Kingston thingie?
-Check that it matches the photo above. Check that it's listed as being an MLWG2. That's the badger!
+Check that it matches the photo above - you want it to have a black top and bottom with white edging. Check that it's listed as being an MLWG2. That's the badger!
 
 ## Can you sell me one?
-Maybe, but I'm worried about warranty implications of doing this. There are half a dozen of these things being used every week in Australia. They work. I'm just worried that I won't be able to provide the level of support that would go along with a more traditional 'goods in exchange for cash' transaction. I'm a little bit scared of the Australian Consumer Law!
+Contact me and we'll chat. I'd rather you spend an hour making your own - that way you can help out all of your friends from nearby parkruns who are super jealous of yours!
 
 ## Can I use the MLWG2 for all of those great features I see on the Kingston website?
 Nope.  It's a single-purpose parkrunPortable appliance when the installer has finished with it.
