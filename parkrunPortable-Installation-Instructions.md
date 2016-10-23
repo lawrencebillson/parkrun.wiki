@@ -55,7 +55,7 @@ After the copy has finished, the MLWG2 will reboot and automatically install the
 2. You can remove the USB stick and close your terminal/PuTTY session
 2. Copy this address into your web browser: `park.run`
 3. You should now see the controls for parkrunPortable in your browser window!
-4. Read [Bron's Instructions](https://github.com/lawrencebillson/parkrun/raw/master/OperatingInstructions-parkrunPortable%20v1-3.pdf) and process some results before using it on a live parkrun; run directors should have access to the test system. 
+4. Read [Bron's Instructions](https://github.com/lawrencebillson/parkrun/wiki/User-Instructions) and process some results before using it on a live parkrun; run directors should have access to the test system. 
 5. Optional but recommended - Telnet to 192.168.2.1 and run `passwd`. This will set the root password for the device (not the _bushypark_ wireless key).
 
 
