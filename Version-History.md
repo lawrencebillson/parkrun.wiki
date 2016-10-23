@@ -1,4 +1,4 @@
-# 1.6
+# 1.6 (Current)
 * Further stopwatch reliability enhancements
 * Automatic stopwatch detection
 
