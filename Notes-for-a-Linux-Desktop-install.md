@@ -5,10 +5,11 @@ I've been donated a couple of laptops that don't have Windows licenses and have 
 * Boot from the CD and follow the 'install' prompts and insert the USB stick
 * Follow the prompts
 * When asked what software to install, select "gnome", "web server" and "SSH Server"
+* Boot into the newly installed OS
+* Configure the web server to only respond to 127.0.0.1 - change "Listen 80" to "Listen 127.0.0.1:80" in the /etc/apache2/ports.cfg file
+* Add a park.run entry in the /etc/hosts file pointing to 127.0.0.1
 
 
 Things I know I'll need to do:
-* Configure the web server to only respond to 127.0.0.1
-* Add a 'park.run' hosts entry
+
 * Copy the software into the 'cgi' folder - check that it works!
-* Install a decent web browser
