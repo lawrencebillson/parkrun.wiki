@@ -6,6 +6,9 @@ Here's a photo of one from Kingston:
 
 ![Kingston MLWG2](http://media.kingston.com/images/products/MLWG2_64GB_lr.jpg)
 
+**New: initial support for the Kingston MLW221 is being added!** [Details here.](https://github.com/lawrencebillson/parkrun/wiki/MLW221)
+
+
 ## What parkrun timekeeping/barcode stuff does it support?
 parkrunPortable has been tested with:
 * Opticon OPN-3002 barcode scanner
