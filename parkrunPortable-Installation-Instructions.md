@@ -50,7 +50,7 @@ After the copy has finished, the MLWG2 will reboot and automatically install the
 
 
 
-##Testing
+## Testing
 1. Connect to the _parkrunPortable_ wireless LAN, password: `bushypark`
 2. You can remove the USB stick and close your terminal/PuTTY session
 2. Copy this address into your web browser: `park.run`
