@@ -19,7 +19,7 @@ parkrunPortable has been tested with:
 Yes, as long as it's got wifi and a web browser. Apple iPhones and iPads will need a better browser than Safari, but that's all pretty easy. 
 
 ## How do I use it?
-Bronwyn Bell has written some great run director instructions here: [User Instructions](https://github.com/lawrencebillson/parkrun/blob/master/tmp/parkrunPortable%20v1-6.pdf)
+Bronwyn Bell has written some great run director instructions here: [User Instructions](https://github.com/lawrencebillson/parkrun/raw/master/tmp/parkrunPortable%20v1-6.pdf)
 
 A list of recommended [web browsers is here.](https://github.com/lawrencebillson/parkrun/wiki/Working-Web-Browsers)
 
